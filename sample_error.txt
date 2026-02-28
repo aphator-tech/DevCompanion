@@ -1,0 +1,6 @@
+Error: Internal Server Error
+    at handleRequest (src/controllers/userController.js:45:12)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Server.handler (src/server.js:12:3)
+HTTP 500
+ECONNREFUSED 127.0.0.1:5432

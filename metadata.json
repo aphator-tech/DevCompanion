@@ -1,0 +1,5 @@
+{
+  "name": "DevCompanion",
+  "description": "A modular, explainable AI-assisted developer toolkit for stack trace analysis and problem routing.",
+  "requestFramePermissions": []
+}
