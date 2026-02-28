@@ -58,7 +58,7 @@ npx tsx src/devcompanion/main.ts chat path/to/error.txt "How do I fix this datab
 
 ## Sample Output
 
-![DevCompanion Interface](https://via.placeholder.com/800x450.png?text=DevCompanion+Interface+Screenshot)
+DevCompanion Interface
 
 ```text
 === DevCompanion Analysis ===
